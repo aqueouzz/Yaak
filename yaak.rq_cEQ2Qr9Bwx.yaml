@@ -1,0 +1,27 @@
+type: http_request
+model: http_request
+id: rq_cEQ2Qr9Bwx
+createdAt: 2025-10-23T19:46:59.006150500
+updatedAt: 2025-10-24T13:18:31.888964600
+workspaceId: wk_KqHufGd4P6
+folderId: fl_yFmCBBA89c
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "email":"francisco.stht@gmail.coms",
+      "password":"12345678"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: 29i4i65vAa
+method: POST
+name: Login
+sortPriority: -1761150410241.0
+url: ${[ URL ]}auth/login
+urlParameters: []

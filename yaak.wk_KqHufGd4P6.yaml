@@ -1,0 +1,23 @@
+type: workspace
+model: workspace
+id: wk_KqHufGd4P6
+createdAt: 2025-10-22T16:22:58.694582600
+updatedAt: 2025-10-24T14:32:05.621946100
+authentication:
+  token: ${[ accessToken ]}
+authenticationType: bearer
+description: ''
+headers:
+- enabled: false
+  name: Authorization
+  value: ''
+  id: 4iuy3HNkWy
+- enabled: true
+  name: ''
+  value: ''
+  id: azsmeYZqae
+name: Yaak
+encryptionKeyChallenge: eUE0azNuQwHw3AZ5fZyvmAXoaPhvm3VQ0MwcsIV4E2SYubesFcpBrTyW10JYcI+RI2hqrJV7ru/Z7qCzzTStqsWZSAkQMgmFC/WKjfYAnGL1USaM+vB7mNqah2yBz/INyQA=
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0

@@ -1,0 +1,99 @@
+type: http_request
+model: http_request
+id: rq_reAN8jr2gH
+createdAt: 2025-10-22T16:26:50.243312200
+updatedAt: 2025-10-24T14:28:45.431955600
+workspaceId: wk_KqHufGd4P6
+folderId: fl_yFmCBBA89c
+authentication: {}
+authenticationType: null
+body:
+  form:
+  - enabled: true
+    id: Yr9W5mu2e7
+    name: run
+    value: '168316968'
+  - enabled: true
+    id: kEPINvrfhd
+    name: username
+    value: daeselixir
+  - enabled: true
+    id: ysFIF5QMaf
+    name: password
+    value: '12345678'
+  - enabled: true
+    id: Mr9ZZ8pfQq
+    name: firstName
+    value: ssssss
+  - enabled: true
+    id: HJRgr6VUSb
+    name: lastName
+    value: ssssss
+  - enabled: true
+    id: cb82UvJYRU
+    name: email
+    value: francsic@gmail.co
+  - enabled: true
+    id: RGV250S4d4
+    name: phone
+    value: ''
+  - enabled: true
+    id: R0yyVjKq2f
+    name: direction
+    value: ''
+  - enabled: true
+    id: xaV8hvHYXh
+    name: birthDate
+    value: ''
+  - enabled: true
+    id: WUi70u675R
+    name: businessID
+    value: ''
+  - enabled: true
+    id: ppRmCvtR4X
+    name: ubicationID
+    value: ''
+  - enabled: true
+    id: twMUbJpCgm
+    name: areaID
+    value: ''
+  - enabled: true
+    id: UvIm0pB4yE
+    name: tituloID
+    value: ''
+  - enabled: true
+    id: E5Z4JNyNS2
+    name: rolID
+    value: ''
+  - enabled: true
+    file: C:\Users\Fsoto\Desktop\API-REST-NACHIPAWELLBOATS\src\uploads\user-default.png
+    id: 92pkqUx3eX
+    name: photoProfile
+  - enabled: true
+    id: wfdIZFqg0Z
+    name: internalRol
+    value: ''
+  - enabled: true
+    id: Du0RD6rKew
+    name: ''
+    value: ''
+bodyType: multipart/form-data
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: multipart/form-data
+  id: BQFVUX5tHz
+- enabled: false
+  name: Authorization
+  value: ''
+  id: PSJys5Dz0f
+- enabled: true
+  name: ''
+  value: ''
+  id: rnk9ivvqu5
+method: POST
+name: Create
+sortPriority: -1761150410241.0
+url: ${[ URL ]}auth/register
+urlParameters: []
